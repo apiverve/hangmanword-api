@@ -35,7 +35,9 @@ paths:
           schema:
             type: string
           required: false
-          description: Difficulty level
+          description: >-
+            Difficulty by letter count: easy is 6 letters or fewer, medium 5-9,
+            hard 8 or more
           example: medium
         - name: count
           in: query
