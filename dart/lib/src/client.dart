@@ -50,7 +50,7 @@ final _formatPatterns = {
 ///
 /// Parameters:
 /// * [category] - Word category
-/// * [difficulty] - Difficulty level
+/// * [difficulty] - Difficulty by letter count: easy is 6 letters or fewer, medium 5-9, hard 8 or more
 /// * [count] - Number of words [min: 1, max: 10]
 /// * [image] - Set to true to generate a downloadable puzzle image
 class HangmanwordClient {
