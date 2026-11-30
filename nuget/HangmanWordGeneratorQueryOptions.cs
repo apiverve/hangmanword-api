@@ -17,7 +17,7 @@ namespace APIVerve.API.HangmanWordGenerator
         public string Category { get; set; }
 
         /// <summary>
-        /// Difficulty level
+        /// Difficulty by letter count: easy is 6 letters or fewer, medium 5-9, hard 8 or more
         /// </summary>
         [JsonProperty("difficulty")]
         public string Difficulty { get; set; }
